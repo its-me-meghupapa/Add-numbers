@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdditionProgram</title>
+    <style>
+        body{
+            background-color: blueviolet;
+            text-align: center;
+            margin:85px;
+        }
+        h1{
+            color: azure;
+            margin: top 20px;
+            font-family:'Lucida Sans Unicode';
+        }
+        input{
+        padding:10px;
+        margin: 25px;
+        }
+        button{
+            padding:10px;
+        }
+    </style>
+</head>
+<body>
+    <h1><b>Add Numbers</b></h1>
+    <input type="number" id="num1" placeholder="Enter the first number">
+    <input type="number" id="num2" placeholder="Enter the second number"><br><br>
+    <button onclick="addnumbers()">ADD</button>
+    <h4 id="result"></h4>
+    <script>
+        function addnumbers(){
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            let sum = a + b;
+            document.getElementById("result").innerHTML= "Sum =" + sum;
+        }
+    </script>
+
+</body>
+</html>
